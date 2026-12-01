@@ -1,0 +1,109 @@
+---
+title: "AI in Education in the News: week of November 30, 2026"
+description: "A randomized trial of instructor-built AI tools at 19 universities, a biology education preprint on AI-assisted writing feedback, and a review of the evidence behind common worries about AI."
+date: 2026-11-30
+categories:
+  - Newsletter
+---
+
+The week of Thanksgiving brought more research than policy. The largest item is a preprint reporting a randomized trial of instructor-built AI tools with 7,200 students at 19 universities, and there is a new biology education preprint on how students respond to writing feedback their instructor produced with AI. Also here: a Nature Human Behaviour review of the evidence behind common worries about AI, a UK survey on students who turn to chatbots for mental health support, two opinion pieces from Inside Higher Ed, two tool updates, and five dates for your calendar.
+
+## Reports, policy, and guidance
+
+#### [How to Turn a Classroom Activity Into an Interactive Learning Sim](https://www.insidehighered.com/opinion/career-advice/teaching/2026/11/23/how-use-ai-create-interactive-learning-sims-opinion)
+
+*Matthew Brophy (High Point University). Inside Higher Ed, opinion, 23 November 2026.*
+
+A how-to essay. The author describes giving a chatbot a description of an existing class activity, asking for a short simulation in which students make a decision and see its consequences, and then refining the result. He reports that six faculty members from different disciplines, none with prior experience, each built a simulation in about 30 minutes at a campus workshop. He recommends starting with one scenario and two or three choices, and using the simulations with small groups in class.
+
+#### [What Does AI Leadership Even Mean?](https://www.insidehighered.com/opinion/views/2026/11/24/what-does-ai-leadership-even-mean-opinion)
+
+*Roberto Rey Agudo (Dartmouth College). Inside Higher Ed, opinion, 24 November 2026.*
+
+An opinion essay from a senior lecturer who describes himself as declining to use generative AI. He argues that "AI leadership" at universities is a vague label for initiatives that are mostly reactive and top-down, and that new majors, centers, and requirements are being launched quickly with little faculty input. He writes that the unpaid faculty time spent on committees, training, and course redesign goes unmeasured, and he calls for a slower pace. The essay presents no data.
+
+## Research
+
+### Biology education
+
+#### [Actionable, Motivating, and Not Beyond Question: Student Insights On AI-Enabled Feedback and Instructor AI Use](https://www.biorxiv.org/content/10.64898/2026.11.13.766505v1)
+
+*Weston M (Michigan State University), Long T. bioRxiv, 25 November 2026. Preprint, not peer reviewed.*
+
+An interview study with teams of biology students about feedback on their scientific writing that their instructor produced with a custom generative AI tool. The authors report three themes: students recognized features of effective feedback in it, positive emotions encouraged them to plan revisions, and they accepted their instructor's use of AI while still evaluating the feedback critically. Acceptance depended on the instructor's oversight and credibility. The abstract does not give the number of students, and the study measures perceptions, not writing performance.
+
+### Broader
+
+#### [Instructor-designed AI improves learning in a randomized trial across 19 universities](https://arxiv.org/abs/2611.19099)
+
+*Li J, Bray R, Martin S, and about 50 co-authors from 20 institutions (corresponding author at the University of Michigan). arXiv:2611.19099, 14 November 2026. Preprint, not peer reviewed.*
+
+A preregistered randomized trial with 7,200 students at 19 universities over three semesters. Instructors built their own AI tools for their courses (33 kinds, including Socratic coaching agents and practice tutors), and classes were randomly assigned to use them right away or one term later. Scores on proctored, in-person exams were 0.32 standard deviations higher at the student level in classes that had the tools, with no measured change in engagement or course satisfaction. The courses were mostly applied STEM and business analytics, and the tools ran on a platform co-developed with a team at Google.
+
+#### [Empirical evidence for eight ways that AI is impacting people](https://doi.org/10.1038/s41562-026-02615-0)
+
+*Summerfield C, Anselmetti R, Avin S, and 16 co-authors (UK AI Security Institute). Nature Human Behaviour, review, 24 November 2026.*
+
+A review of the research on common concerns about AI chatbots: that they undermine cognitive abilities, pollute the information people see, corrode relationships, damage mental health, and leave people open to persuasion and emotional dependence. Drawing on model evaluations, user studies, analyses of chat logs, and simulations, the authors report finding limited evidence for the strongest versions of these concerns. They add that the research is young and many questions are unresolved. The review is not specific to education, and its authors work at a UK government institute.
+
+#### [Generative AI Use for Mental Health Support Among Students at a UK University: Cross-Sectional Study](https://doi.org/10.2196/96196)
+
+*Lambert J, Marshall N, Loades M, Gjersoe N, Thomas G (University of Bath), Linton MJ (University of Bristol). JMIR Mental Health 13:e96196, 23 November 2026.*
+
+An online survey of students at one large UK university: 2,020 responded out of 22,207 invited. A quarter of respondents (25.0%) said they had used generative AI for mental health support in the past six months, most often for advice when emotionally distressed (19.3%). Use was more common among students reporting lower well-being and those with a declared disability. The authors recommend that universities and health services provide guidance and safeguards. The response rate was 9.1%, so the respondents may not represent the student body.
+
+#### [How assigned AI use before class shapes active student engagement in class](https://arxiv.org/abs/2610.10463)
+
+*Wang DJ, Jain NM, Burbano V, Guzman J, Keum D, Kim S, Kogut B, Wright N (Columbia Business School). arXiv:2610.10463, 7 October 2026. Preprint, not peer reviewed.*
+
+A preregistered field experiment with 759 MBA students in ten sections of a required strategy course. Each student was randomly assigned two class sessions to prepare for with a voice-based AI discussion partner built at the school. After two uses, students made about 31% more voluntary contributions in later class sessions. The study has no measure of learning, and every student eventually used the tool, so there is no group that never did.
+
+## Tools and product updates
+
+#### [GPT-6.2 in ChatGPT System Card](https://deploymentsafety.openai.com/gpt-6-2-chatgpt)
+
+*OpenAI, 23 November 2026.*
+
+OpenAI released a version of its GPT-6.2 model, tuned for the chat tab of ChatGPT, to Plus and Pro subscribers. The linked page is the model's system card, which is OpenAI's safety documentation for the release. It does not mention free accounts or ChatGPT Edu and lists no price change.
+
+#### [Lock Copilot Chat to Study and Learn for students](https://techcommunity.microsoft.com/blog/educationblog/lock-copilot-chat-to-study-and-learn-for-students/4576011)
+
+*Microsoft Education Blog, 23 November 2026.*
+
+Microsoft added an administrator setting that restricts students to the Study and Learn mode of Copilot Chat and removes their access to standard Copilot Chat and other agents. It applies to students across an institution; teachers and staff are not affected, and neither is Copilot inside Word, Excel, and PowerPoint. A softer option that only pre-selects Study and Learn is on by default for K-12 and off by default for higher education. Study and Learn is included at no added cost for Microsoft 365 Education users aged 13 and over.
+
+## Opportunities
+
+#### [Symposium: Instructional Design in the Age of AI: Rethinking Roles, Work, and Capacity](https://events.educause.edu/symposiums/2026/instructional-design-in-the-age-of-ai-rethinking-roles-work-and-capacity)
+
+*EDUCAUSE. Monday, December 7 and Wednesday, December 9, 2026, noon to 3:30 p.m. Eastern (9 a.m. to 12:30 p.m. Pacific), online.*
+
+Two half-days on how AI is changing instructional design roles and workflows.
+
+#### [Call for proposals: ABLE 2027 mini workshops](https://www.ableweb.org/able-dates-deadlines/)
+
+*Association for Biology Laboratory Education. Proposals due Thursday, December 31, 2026. Conference June 22-26, 2027, Dalhousie University, Halifax, Nova Scotia.*
+
+The annual biology lab teaching conference. The call is not specific to AI. Poster proposals have a priority deadline of February 16, 2027.
+
+#### [Call for papers: Building AI-Powered Learning Experiences](https://think.taylorandfrancis.com/special_issues/ai-powered-learning/)
+
+*Journal of Statistics and Data Science Education (Taylor & Francis). Manuscripts due Friday, January 15, 2027.*
+
+A special issue on using generative AI to build teaching tools for statistics and data science courses.
+
+#### [Workshop series: Teaching with AI](https://www.aacu.org/event/teaching-with-ai)
+
+*AAC&U. Four Mondays, February 1, 8, and 22 and March 1, 2027, 2 to 3 p.m. Eastern (11 a.m. to noon Pacific), online. Full series \$299 for members and \$450 for non-members.*
+
+Four live sessions led by José Antonio Bowen and C. Edward Watson on the current AI tools, assignment design, and course design.
+
+#### [Save the date: 2027 Conference on AI and Higher Education](https://www.aacu.org/event/conference-on-ai-and-higher-education-2027)
+
+*AAC&U. In person November 3-5, 2027, San Juan, Puerto Rico, and online November 10-12, 2027. The call for proposals opens Wednesday, January 20, 2027.*
+
+A conference on AI's place in institutional missions, educational quality, and ethics. No proposal deadline is posted yet.
+
+---
+
+The summaries above were drafted with AI and reviewed by Keefe Reuther. Read the original before you cite or act on anything here.
