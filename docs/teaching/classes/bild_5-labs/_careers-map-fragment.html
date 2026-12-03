@@ -1,0 +1,239 @@
+<style>
+
+.b5map{--paper:#fffefa;--tile:#f1eee6;--ink:#2b2d33;--muted:#5c5a61;--rule:#cfc7b8;--teal:#2a9d8f;--coral:#e76f51;--gold:#e9b949;
+  --teal-t:#1b6f66;--coral-t:#a83f25;--gold-t:#7a5a07;
+  font-family:"Rubik",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--paper);
+  line-height:1.45;font-size:16px;max-width:1040px;margin:0 auto;padding:24px 18px 40px;box-sizing:border-box}
+.b5map *{box-sizing:border-box}
+.b5map h1{font-size:2rem;line-height:1.15;margin:0 0 6px;font-weight:700}
+.b5map h2{font-size:1.25rem;margin:34px 0 4px;font-weight:700;border-bottom:0;padding-bottom:0}
+.b5map h3{font-size:1.05rem;margin:0 0 4px;font-weight:700}
+.b5map p{margin:0 0 10px}
+.b5map .lede{color:var(--muted);font-size:1.05rem;max-width:62ch}
+.b5map .hint{color:var(--muted);font-size:.95rem;margin-bottom:12px}
+.b5map .dots{display:flex;gap:8px;margin-bottom:14px}
+.b5map .dots span{width:26px;height:26px;border-radius:7px;display:block;box-shadow:0 3px 0 rgba(0,0,0,.18)}
+.b5map .grid{display:grid;gap:12px}
+.b5map .g5{grid-template-columns:repeat(5,1fr)}
+.b5map .g4{grid-template-columns:repeat(4,1fr)}
+.b5map .g3{grid-template-columns:repeat(3,1fr)}
+.b5map .g2{grid-template-columns:repeat(2,1fr)}
+.b5map .tile{background:var(--tile);border:3px solid var(--rule);border-radius:14px;padding:12px 14px}
+.b5map .tile small,.b5map .tile .sub{display:block;color:var(--muted);font-size:.9rem}
+.b5map .toolkit .tile{border-color:var(--teal)}
+.b5map .unlock{border-color:var(--coral)}
+.b5map .unlock .num{font-size:.8rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--coral-t)}
+.b5map .unlock .from{font-size:.9rem;color:var(--teal-t);font-weight:600;margin:2px 0 6px}
+.b5map code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.92em;background:#fff;border:1px solid var(--rule);border-radius:5px;padding:0 4px;color:inherit}
+.b5map .tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}
+.b5map .tabs button{font:inherit;font-weight:600;color:var(--ink);background:var(--tile);border:0;border-radius:999px;padding:9px 16px;cursor:pointer;box-shadow:0 3px 0 var(--rule)}
+.b5map .tabs button:hover{background:#e9e4d8}
+.b5map .tabs button[aria-pressed="true"]{background:var(--ink);color:#fff;box-shadow:0 3px 0 #000}
+.b5map .tabs button:focus-visible,.b5map a:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.b5map .career{border:3px solid var(--gold);border-radius:16px;padding:16px 18px;background:#fff;margin-bottom:14px}
+.b5map .career .roles{color:var(--muted);margin-bottom:12px}
+.b5map .career .cols{display:grid;grid-template-columns:1fr 1fr;gap:12px 22px}
+.b5map .career .block{margin-top:16px}
+.b5map .links{margin:0;line-height:1.7}
+.b5map .career .span{grid-column:1/-1}
+.b5map .sublabel{font-weight:700;font-size:.95rem;margin-bottom:3px}
+.b5map .label{font-size:.8rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;margin-bottom:4px}
+.b5map .label.have{color:var(--teal-t)} .b5map .label.next{color:var(--coral-t)} .b5map .label.lang{color:var(--gold-t)} .b5map .label.num{color:var(--ink)}
+.b5map ul{margin:0;padding-left:1.1em} .b5map li{margin:2px 0}
+.b5map .chips{display:flex;flex-wrap:wrap;gap:6px}
+.b5map .chip{border-radius:999px;padding:3px 11px;font-size:.9rem;font-weight:600;border:2px solid var(--teal);background:var(--tile)}
+.b5map .chip.u{border-color:var(--coral)}
+.b5map .stat{border-left:5px solid var(--ink);padding:2px 0 2px 12px;margin:0 0 8px}
+.b5map .stat a{color:var(--ink);font-weight:600;white-space:nowrap}
+.b5map .none{color:var(--muted);font-style:italic}
+.b5map .sources li{margin:6px 0;font-size:.93rem}
+.b5map a{color:var(--teal-t)}
+.b5map footer{margin-top:28px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--rule);padding-top:12px}
+@media (max-width:820px){.b5map .g5,.b5map .g4,.b5map .g3{grid-template-columns:repeat(2,1fr)}.b5map .career .cols{grid-template-columns:1fr}}
+@media (max-width:480px){.b5map .g5,.b5map .g4,.b5map .g3,.b5map .g2{grid-template-columns:1fr}.b5map h1{font-size:1.6rem}}
+@media print{.b5map .tabs{display:none}.b5map .career{display:block!important;break-inside:avoid}}
+</style>
+<div class="b5map" id="b5map">
+<div class="dots" aria-hidden="true"><span style="background:#e76f51"></span><span style="background:#e9b949"></span><span style="background:#2a9d8f"></span><span style="background:#5d9de6"></span></div>
+<p class="lede">Every path below draws on the same toolkit: six things you practiced in BILD 5. Pick a path to see the study designs, the statistical methods, the languages and tools you will meet, and where to train next.</p>
+<h2 id="b5-toolkit">Your BILD 5 toolkit</h2>
+<div class="grid g3 toolkit">
+<div class="tile"><h3>Experimental design</h3><span class="sub">Questions and hypotheses, experimental units, controls, replication, sampling, study designs, ethics review</span></div>
+<div class="tile"><h3>Describing data</h3><span class="sub">Data types, tidy data, mean and median, standard deviation, IQR, outliers</span></div>
+<div class="tile"><h3>Uncertainty</h3><span class="sub">Standard error, confidence intervals, <span style="white-space:nowrap">p-values</span>, alpha, power and sample size</span></div>
+<div class="tile"><h3>Statistical models</h3><span class="sub"><span style="white-space:nowrap">t-tests</span>, ANOVA with Tukey&#x27;s HSD, <span style="white-space:nowrap">chi-squared</span>, correlation, linear regression, checking assumptions</span></div>
+<div class="tile"><h3>Data visualization</h3><span class="sub">Choosing the plot that fits the variables and the question</span></div>
+<div class="tile"><h3>Code</h3><span class="sub">Reading, filtering, testing and plotting data in R</span></div>
+</div>
+<h2 id="b5-unlocks">Five questions, five next levels</h2>
+<p class="hint">Every analysis starts from a question. Each question has a method you used in BILD 5 and a next level. At every level, the method assumes something about the data: parametric methods (the ones you learned), non-parametric, resampling and Bayesian methods assume different things.</p>
+<div class="grid g5">
+<div class="tile unlock"><div class="num">Question 1</div><h3>Detect differences</h3><div class="from">In BILD 5: t-tests, ANOVA, chi-squared</div><span class="sub">Next level: mixed models, for rows that are not independent. They keep every measurement and are told which ones belong together.</span></div>
+<div class="tile unlock"><div class="num">Question 2</div><h3>Find associations</h3><div class="from">In BILD 5: correlation, linear regression</div><span class="sub">Next level: several predictors in one model, <code style="white-space:nowrap">lm(y ~ x1 + x2)</code>, each holding the others constant.</span></div>
+<div class="tile unlock"><div class="num">Question 3</div><h3>Predict</h3><div class="from">In BILD 5: the regression line</div><span class="sub">Next level: predicting yes or no with logistic regression, then machine learning.</span></div>
+<div class="tile unlock"><div class="num">Question 4</div><h3>Summarize many variables</h3><div class="from">In BILD 5: not yet</div><span class="sub">Next level: principal component analysis (PCA) squeezes many columns into a few.</span></div>
+<div class="tile unlock"><div class="num">Question 5</div><h3>Find hidden groups</h3><div class="from">In BILD 5: not yet</div><span class="sub">Next level: clustering proposes groups that nobody measured.</span></div>
+</div>
+<h2 id="b5-paths">Pick a path</h2>
+<p class="hint">Everything specific to a path appears in the gold box. The lists below are general examples, not a complete inventory.</p>
+<div class="tabs" role="group" aria-label="Career paths" hidden>
+<button type="button" data-career="health" aria-pressed="false">Health professions</button>
+<button type="button" data-career="bench" aria-pressed="false">Research scientist</button>
+<button type="button" data-career="tech" aria-pressed="false">Research associate or lab technician</button>
+<button type="button" data-career="bioinf" aria-pressed="false">Bioinformatics and computational biology</button>
+<button type="button" data-career="pubhealth" aria-pressed="false">Public health and epidemiology</button>
+<button type="button" data-career="biotech" aria-pressed="false">Biotech and pharma</button>
+<button type="button" data-career="ecology" aria-pressed="false">Ecology, environment and conservation</button>
+<button type="button" data-career="educ" aria-pressed="false">Science education and communication</button>
+<button type="button" data-career="policy" aria-pressed="false">Policy, regulation and law</button>
+<button type="button" data-career="all" aria-pressed="false">Show all</button>
+</div>
+<section class="career" id="b5-health" data-career="health">
+<h3>Health professions</h3><div class="roles">Physician, physician assistant, nurse, pharmacist, dentist</div>
+<div class="cols">
+<div><div class="label have">Study designs</div><ul><li>Randomized trials, including non-inferiority trials</li><li>Cohort and case-control studies</li><li>Case reports and case series</li><li>Systematic reviews and meta-analysis</li></ul></div>
+<div><div class="label next">Statistical models, metrics and tests</div><ul><li>Odds ratios, relative risk and number needed to treat</li><li>Intention-to-treat analysis</li><li>Kaplan-Meier survival curves and hazard ratios</li><li>Logistic regression with several predictors</li><li>Sensitivity, specificity and predictive values</li><li>Chi-squared tests and t-tests</li></ul></div>
+<div><div class="label num">Qualitative data</div><ul><li>Interviews and focus groups with patients and clinicians</li><li>Themes coded from what people said or wrote</li></ul></div>
+<div><div class="label lang">Languages and tools</div><p>Mostly reading: PubMed, the Cochrane Library, guidelines. Research teams use SPSS, SAS, Stata and R.</p></div>
+</div>
+<div class="block"><div class="label num">Where to train next</div><p class="links"><a href="https://training.cochrane.org/essentials" target="_blank" rel="noopener">Cochrane Evidence Essentials</a> (free course) <span aria-hidden="true">&middot;</span> <a href="https://leanpub.com/imstat" target="_blank" rel="noopener">Introduction to Modern Statistics</a> (free textbook) <span aria-hidden="true">&middot;</span> <a href="https://explorehealthcareers.org/careers/" target="_blank" rel="noopener">ExploreHealthCareers.org</a> (career guide)</p></div>
+<div class="block"><div class="label num">Published numbers</div>
+<p class="stat">60% of articles in five major medical journals used a multivariable model. <a href="#b5-src-tetrault">(Tetrault et al. 2008)</a></p>
+<p class="stat">About 1 in 5 questions in each MCAT science section tests research design or statistical reasoning. <a href="#b5-src-aamc">(AAMC 2020)</a></p>
+</div></section>
+<section class="career" id="b5-bench" data-career="bench">
+<h3>Research scientist</h3><div class="roles">Laboratory researcher in a university, government or company</div>
+<div class="cols">
+<div><div class="label have">Study designs</div><ul><li>Controlled experiments with randomization and blinding</li><li>Factorial designs</li><li>Blocked designs, such as by litter or batch</li><li>Repeated measures on the same animal or culture</li><li>Dose-response experiments</li></ul></div>
+<div><div class="label next">Statistical models, metrics and tests</div><ul><li>t-tests, one-way and two-way ANOVA, post hoc tests</li><li>Non-parametric tests, such as Mann-Whitney</li><li>Mixed models for cells within animals</li><li>Dose-response curves</li><li>Power analysis for animal protocols</li></ul></div>
+<div class="span"><div class="label lang">Languages and tools</div><p>GraphPad Prism for statistics, ImageJ for images, and R or Python as analyses grow.</p></div>
+</div>
+<div class="block"><div class="label num">Where to train next</div><p class="links"><a href="https://www.huber.embl.de/msmb/" target="_blank" rel="noopener">Modern Statistics for Modern Biology</a> (free textbook) <span aria-hidden="true">&middot;</span> <a href="https://eda.nc3rs.org.uk" target="_blank" rel="noopener">Experimental Design Assistant</a> (free tool) <span aria-hidden="true">&middot;</span> <a href="https://myidp.sciencecareers.org/" target="_blank" rel="noopener">myIDP</a> (career planner)</p></div>
+<div class="block"><div class="label num">Published numbers</div>
+<p class="stat">84.5% of physiology papers used a t-test or an ANOVA. <a href="#b5-src-weissgerber">(Weissgerber et al. 2018)</a></p>
+<p class="stat">46% of sampled animal studies had pseudoreplication; 22% clearly counted the right unit. <a href="#b5-src-lazic">(Lazic et al. 2018)</a></p>
+</div></section>
+<section class="career" id="b5-tech" data-career="tech">
+<h3>Research associate or lab technician</h3><div class="roles">A first job for many biology graduates, in academic and industry labs</div>
+<div class="cols">
+<div><div class="label have">Study designs</div><ul><li>Biological and technical replicates</li><li>Positive and negative controls</li><li>Randomized sample order and plate layout</li><li>Standard operating procedures and assay validation</li></ul></div>
+<div><div class="label next">Statistical models, metrics and tests</div><ul><li>Standard curves, often a regression line</li><li>Mean, standard deviation and coefficient of variation</li><li>Quality control limits and charts</li></ul></div>
+<div class="span"><div class="label lang">Languages and tools</div><p>Spreadsheets and a lab information system (LIMS) first, then R or Python as the data grow.</p></div>
+</div>
+<div class="block"><div class="label num">Where to train next</div><p class="links"><a href="https://courses.ibiology.org/catalog/LE/SP" target="_blank" rel="noopener">Let&#x27;s Experiment</a> (free iBiology course) <span aria-hidden="true">&middot;</span> <a href="https://www.bls.gov/ooh/life-physical-and-social-science/biological-technicians.htm" target="_blank" rel="noopener">Biological technicians</a> (career outlook, BLS)</p></div>
+</section>
+<section class="career" id="b5-bioinf" data-career="bioinf">
+<h3>Bioinformatics and computational biology</h3><div class="roles">Data analyst, genomics specialist, computational modeler</div>
+<div class="cols">
+<div><div class="label have">Study designs</div><ul><li>Treated versus control samples, with biological replicates</li><li>Batches, planned so they do not line up with the treatment</li><li>Discovery screens and omics: genomes, RNA, proteins</li><li>Genome-wide association studies in large cohorts</li></ul></div>
+<div><div class="label next">Statistical models, metrics and tests</div><ul><li>Sequence alignment and searches, such as BLAST</li><li>Differential expression, with false discovery rates</li><li>PCA and clustering</li><li>Machine learning, including deep learning</li></ul></div>
+<div class="span"><div class="label lang">Languages and tools</div><p>R, Python, Bash, SQL and Git; Nextflow or Snakemake pipelines on clusters. BIMM 143 at UC San Diego works in R.</p></div>
+</div>
+<div class="block"><div class="label num">Where to train next</div><p class="links"><a href="https://bioboot.github.io/bimm143_W25" target="_blank" rel="noopener">BIMM 143 course site</a> (UC San Diego) <span aria-hidden="true">&middot;</span> <a href="https://opensource.posit.co/resources/books/" target="_blank" rel="noopener">Posit open-source books</a> (R, Python, machine learning) <span aria-hidden="true">&middot;</span> <a href="https://training.galaxyproject.org/" target="_blank" rel="noopener">Galaxy Training Network</a> (free tutorials)</p></div>
+<div class="block"><div class="label num">A published number</div>
+<p class="stat">87% of 704 NSF-funded biology lab heads used big data sets or expected to within 3 years. <a href="#b5-src-barone">(Barone et al. 2017)</a></p>
+</div></section>
+<section class="career" id="b5-pubhealth" data-career="pubhealth">
+<h3>Public health and epidemiology</h3><div class="roles">Epidemiologist, biostatistician, health department analyst</div>
+<div class="cols">
+<div><div class="label have">Study designs</div><ul><li>Cohort, case-control and cross-sectional studies</li><li>Disease surveillance and outbreak investigation</li><li>Surveys of sampled populations</li><li>Trials that randomize whole communities</li></ul></div>
+<div><div class="label next">Statistical models, metrics and tests</div><ul><li>Incidence, prevalence and age-adjusted rates</li><li>Odds ratios and relative risk</li><li>Logistic regression and survival analysis</li><li>Causal diagrams, to choose what to adjust for</li><li>Quality-adjusted and disability-adjusted life years</li></ul></div>
+<div><div class="label num">Qualitative data</div><ul><li>Interviews and focus groups in communities</li><li>Themes coded from transcripts</li><li>Mixed methods: numbers paired with interviews</li></ul></div>
+<div><div class="label lang">Languages and tools</div><p>R, SAS, Stata, SPSS and SQL, mapping software, and text-coding software.</p></div>
+</div>
+<div class="block"><div class="label num">Where to train next</div><p class="links"><a href="https://www.epirhandbook.com/" target="_blank" rel="noopener">The Epidemiologist R Handbook</a> (free) <span aria-hidden="true">&middot;</span> <a href="https://miguelhernan.org/whatifbook" target="_blank" rel="noopener">Causal Inference: What If</a> (free textbook)</p></div>
+<div class="block"><div class="label num">Published numbers</div>
+<p class="stat">60% of articles in five major medical journals used a multivariable model. <a href="#b5-src-tetrault">(Tetrault et al. 2008)</a></p>
+<p class="stat">Logistic regression appeared in 48 of 100 research articles in one critical care journal. <a href="#b5-src-murata">(Murata et al. 2025)</a></p>
+<p class="stat">Of 100 recent articles in ten public health journals, 85 were quantitative, 11 used mixed methods and 4 were qualitative. <a href="#b5-src-stickley">(Stickley et al. 2022)</a></p>
+</div></section>
+<section class="career" id="b5-biotech" data-career="biotech">
+<h3>Biotech and pharma</h3><div class="roles">Product development, clinical research, quality control</div>
+<div class="cols">
+<div><div class="label have">Study designs</div><ul><li>Clinical trials, phases 1 to 3, analysis planned in advance</li><li>Dose-finding and non-inferiority trials</li><li>High-throughput screens</li><li>Design of experiments: many settings varied at once</li></ul></div>
+<div><div class="label next">Statistical models, metrics and tests</div><ul><li>Dose-response curves</li><li>Models of how drugs move through the body</li><li>Survival analysis in clinical trials</li><li>Mixed models for repeated measurements on the same patient</li><li>Machine learning on screening data</li><li>Statistical process control in manufacturing</li></ul></div>
+<div class="span"><div class="label lang">Languages and tools</div><p>Python, R, SQL and Bash; SAS and CDISC data standards in clinical trials; GLP, GMP and GCP quality rules.</p></div>
+</div>
+<div class="block"><div class="label num">Where to train next</div><p class="links"><a href="https://ocreco.od.nih.gov/courses/ippcr.html" target="_blank" rel="noopener">NIH clinical research course</a> (free) <span aria-hidden="true">&middot;</span> <a href="https://r4csr.org/" target="_blank" rel="noopener">R for Clinical Study Reports and Submission</a> (free book)</p></div>
+<div class="block"><div class="label num">A published number</div>
+<p class="stat">A survey of about 160 people in biotech, most of them in biopharma, named Python, R, Shell and SQL as the top languages. <a href="#b5-src-cradle">(Cradle 2023)</a></p>
+</div></section>
+<section class="career" id="b5-ecology" data-career="ecology">
+<h3>Ecology, environment and conservation</h3><div class="roles">Environmental scientist, conservation biologist, molecular ecologist, consultant. The work spans the field, the lab and the computer.</div>
+<div class="cols">
+<div><div class="label have">Study designs</div><ul><li>Field surveys: transects, plots and mark-recapture</li><li>Field, greenhouse and lab experiments, often blocked</li><li>Long-term monitoring, including satellite images</li><li>Tissue, soil and water samples taken to the lab for DNA and isotopes</li><li>DNA surveys of whole communities: environmental DNA and metagenomics</li></ul></div>
+<div><div class="label next">Statistical models, metrics and tests</div><ul><li>Mixed models and models for counts, compared with AIC</li><li>Diversity indices, ordination and PERMANOVA</li><li>Species distribution models and other spatial models</li><li>Population genetics: genetic diversity and how much populations differ</li><li>Stable isotope ratios and mixing models, for diets and food webs</li><li>Bayesian models</li></ul></div>
+<div><div class="label num">Qualitative data</div><ul><li>Interviews and surveys of the people who use the land or water</li></ul></div>
+<div><div class="label lang">Languages and tools</div><p>R above all, plus Python, mapping software (GIS), and Bash for sequence data.</p></div>
+</div>
+<div class="block"><div class="label num">Where to train next</div><p class="links"><a href="https://r.qcbs.ca/workshops/" target="_blank" rel="noopener">QCBS R Workshop Series</a> (free) <span aria-hidden="true">&middot;</span> <a href="https://r.geocompx.org/" target="_blank" rel="noopener">Geocomputation with R</a> (free textbook) <span aria-hidden="true">&middot;</span> <a href="https://www.esa.org/career-development" target="_blank" rel="noopener">ESA career development</a> (careers)</p></div>
+<div class="block"><div class="label num">Published numbers</div>
+<p class="stat">R was the analysis tool in 58% of ecology articles in 2017. <a href="#b5-src-lai2019">(Lai et al. 2019)</a></p>
+<p class="stat">R was the analysis tool in 71% of conservation articles in 2022. <a href="#b5-src-lai2023">(Lai et al. 2023)</a></p>
+<p class="stat">70 to 95% of articles in three ecology journals used methods beyond ANOVA and simple regression. <a href="#b5-src-barraquand">(Barraquand et al. 2014)</a></p>
+</div></section>
+<section class="career" id="b5-educ" data-career="educ">
+<h3>Science education and communication</h3><div class="roles">Teacher, professor, science writer, museum educator</div>
+<div class="cols">
+<div><div class="label have">Study designs</div><ul><li>Before and after tests, often a concept inventory</li><li>Comparisons of class sections that were not randomly assigned</li><li>Surveys with rating scales</li><li>Classroom observations</li></ul></div>
+<div><div class="label next">Statistical models, metrics and tests</div><ul><li>Test validation: factor analysis and Rasch models</li><li>Mixed models for students within classes</li><li>Several predictors in one model, such as prior grades</li><li>Effect sizes and learning gains</li><li>Agreement between raters</li></ul></div>
+<div><div class="label num">Qualitative data</div><ul><li>Interviews and focus groups with students and teachers</li><li>Written responses coded into themes</li><li>Mixed methods: scores paired with interviews</li></ul></div>
+<div><div class="label lang">Languages and tools</div><p>R, sometimes Python, and software for coding written responses.</p></div>
+</div>
+<div class="block"><div class="label num">Where to train next</div><p class="links"><a href="https://lse.ascb.org/" target="_blank" rel="noopener">LSE Evidence-Based Teaching Guides</a> (free) <span aria-hidden="true">&middot;</span> <a href="https://datascienceineducation.com/" target="_blank" rel="noopener">Data Science in Education Using R</a> (free online) <span aria-hidden="true">&middot;</span> <a href="https://nap.nationalacademies.org/read/13362/chapter/1" target="_blank" rel="noopener">Discipline-Based Education Research</a> (National Academies, free to read)</p></div>
+<div class="block"><div class="label num">A published number</div>
+<p class="stat">59% of 339 biology education research articles collected qualitative data: 48% alongside quantitative data and 11% alone. <a href="#b5-src-lo">(Lo et al. 2019)</a></p>
+</div></section>
+<section class="career" id="b5-policy" data-career="policy">
+<h3>Policy, regulation and law</h3><div class="roles">Science policy analyst, regulatory specialist, patent agent</div>
+<div class="cols">
+<div><div class="label have">Study designs</div><ul><li>Systematic reviews and meta-analysis</li><li>Risk assessment: hazard, dose-response, exposure, risk</li><li>Evidence rated for certainty, as in the GRADE system</li><li>Research ethics rules</li></ul></div>
+<div><div class="label next">Statistical models, metrics and tests</div><ul><li>Pooled effect sizes from meta-analysis</li><li>Dose-response models and exposure estimates</li><li>Benefit-cost analysis, with future effects discounted</li></ul></div>
+<div><div class="label num">Qualitative data</div><ul><li>Interviews with experts and the people affected</li><li>Public comments and hearings</li><li>Close reading of laws, rules and cases</li></ul></div>
+<div><div class="label lang">Languages and tools</div><p>Mostly reading and judging evidence; spreadsheets and sometimes R.</p></div>
+</div>
+<div class="block"><div class="label num">Where to train next</div><p class="links"><a href="https://www.aaas.org/programs/science-technology-policy-fellowships/overview" target="_blank" rel="noopener">AAAS Science &amp; Technology Policy Fellowships</a> (after a doctorate) <span aria-hidden="true">&middot;</span> <a href="https://www.epa.gov/risk/conducting-human-health-risk-assessment" target="_blank" rel="noopener">Conducting a Human Health Risk Assessment</a> (EPA) <span aria-hidden="true">&middot;</span> <a href="https://www.cochrane.org/handbook" target="_blank" rel="noopener">Cochrane Handbook</a> (systematic reviews)</p></div>
+</section>
+<h2 id="b5-every">On every path</h2>
+<div class="grid g2">
+<div class="tile"><h3>Reproducible work</h3><span class="sub">Code and data that someone else can rerun. Your scripts are already this.</span></div>
+<div class="tile"><h3>AI as a coding partner</h3><span class="sub">Assistants write code quickly. Reading it, testing it and knowing what the analysis should be is still your job.</span></div>
+<div class="tile"><h3>Ethics review</h3><span class="sub">IRB approval for research with people, IACUC for animals, and consent that is informed and voluntary.</span></div>
+<div class="tile"><h3>Reading papers critically</h3><span class="sub">What was the unit, what was the design, and does the conclusion go beyond the evidence?</span></div>
+</div>
+<h2 id="b5-sources">Sources</h2>
+<p class="hint">Several of these are a few years old. The exact values have probably moved; the direction has not.</p>
+<ul class="sources">
+<li id="b5-src-aamc">Association of American Medical Colleges (2020). What&#x27;s on the MCAT Exam? Skills 3 and 4 are each listed at 10% of questions in each of the three science sections; AAMC rounds these values to the nearest 5%. The percentages are in the PDF: <a href="https://students-residents.aamc.org/media/9261/download" target="_blank" rel="noopener">https://students-residents.aamc.org/media/9261/download</a>. Outline page: <a href="https://students-residents.aamc.org/prepare-mcat-exam/whats-mcat-exam" target="_blank" rel="noopener">https://students-residents.aamc.org/prepare-mcat-exam/whats-mcat-exam</a></li>
+<li id="b5-src-weissgerber">Weissgerber TL, Garcia-Valencia O, Garovic VD, Milic NM, Winham SJ (2018). Why we need to report more than &#x27;Data were analyzed by t-tests or ANOVA&#x27;. eLife 7:e36163. Articles from June 2017. <a href="https://doi.org/10.7554/eLife.36163" target="_blank" rel="noopener">https://doi.org/10.7554/eLife.36163</a></li>
+<li id="b5-src-lazic">Lazic SE, Clarke-Williams CJ, Munafò MR (2018). What exactly is &#x27;N&#x27; in cell culture and animal experiments? PLoS Biology 16(4):e2005282. Studies from 2011 to 2016 in which parents were treated and offspring were measured. <a href="https://doi.org/10.1371/journal.pbio.2005282" target="_blank" rel="noopener">https://doi.org/10.1371/journal.pbio.2005282</a></li>
+<li id="b5-src-barone">Barone L, Williams J, Micklos D (2017). Unmet needs for analyzing biological big data: a survey of 704 NSF principal investigators. PLoS Computational Biology 13(10):e1005755. Survey from 2016. <a href="https://doi.org/10.1371/journal.pcbi.1005755" target="_blank" rel="noopener">https://doi.org/10.1371/journal.pcbi.1005755</a></li>
+<li id="b5-src-cradle">Cradle (2023). 2022 Bio Developer survey results. Posted May 11, 2023. An industry survey of about 160 respondents, not peer reviewed. <a href="https://www.cradle.bio/blog/2022-bio-developer-survey-results" target="_blank" rel="noopener">https://www.cradle.bio/blog/2022-bio-developer-survey-results</a></li>
+<li id="b5-src-lai2019">Lai J, Lortie CJ, Muenchen RA, Yang J, Ma K (2019). Evaluating the popularity of R in ecology. Ecosphere 10(1):e02567. Articles from 2008 to 2017. <a href="https://doi.org/10.1002/ecs2.2567" target="_blank" rel="noopener">https://doi.org/10.1002/ecs2.2567</a></li>
+<li id="b5-src-lai2023">Lai J, Cui D, Zhu W, Mao L (2023). The use of R and R packages in biodiversity conservation research. Diversity 15(12):1202. Articles from 2008 to 2022. <a href="https://doi.org/10.3390/d15121202" target="_blank" rel="noopener">https://doi.org/10.3390/d15121202</a></li>
+<li id="b5-src-tetrault">Tetrault JM, Sauler M, Wells CK, Concato J (2008). Reporting of multivariable methods in the medical literature. Journal of Investigative Medicine 56(7):954-957. Articles from January to June 2006. <a href="https://doi.org/10.2310/JIM.0b013e31818914ff" target="_blank" rel="noopener">https://doi.org/10.2310/JIM.0b013e31818914ff</a></li>
+<li id="b5-src-murata">Murata A, Kar E, Irwin C, vanSonnenberg E (2025). Analysis of statistics utilized in primary articles in the Journal of Intensive Care Medicine: a prelude to practical pedagogy in biostatistics. Journal of Intensive Care Medicine 40(6):660-668. One journal, 100 articles from 2021. <a href="https://doi.org/10.1177/08850666251318683" target="_blank" rel="noopener">https://doi.org/10.1177/08850666251318683</a></li>
+<li id="b5-src-barraquand">Barraquand F, Ezard THG, Jørgensen PS, Zimmerman N, Chamberlain S, Salguero-Gómez R, Curran TJ, Poisot T (2014). Lack of quantitative training among early-career ecologists: a survey of the problem and potential solutions. PeerJ 2:e285. July 2012 issues of Ecology, Journal of Animal Ecology and Oikos. <a href="https://doi.org/10.7717/peerj.285" target="_blank" rel="noopener">https://doi.org/10.7717/peerj.285</a></li>
+<li id="b5-src-lo">Lo SM, Gardner GE, Reid J, Napoleon-Fanis V, Carroll P, Smith E, Sato BK (2019). Prevailing questions and methodologies in biology education research: a longitudinal analysis of research in CBE-Life Sciences Education and at the Society for the Advancement of Biology Education Research. CBE-Life Sciences Education 18(1):ar9. Articles from 2002 to 2015. <a href="https://doi.org/10.1187/cbe.18-08-0164" target="_blank" rel="noopener">https://doi.org/10.1187/cbe.18-08-0164</a></li>
+<li id="b5-src-stickley">Stickley T, O&#x27;Caithain A, Homer C (2022). The value of qualitative methods to public health research, policy and practice. Perspectives in Public Health 142(4):237-240. The 10 most recent articles in each of ten journals, up to May 2021. <a href="https://doi.org/10.1177/17579139221083814" target="_blank" rel="noopener">https://doi.org/10.1177/17579139221083814</a></li>
+</ul>
+<footer>BILD 5: Data Analysis and Design for Biologists, UC San Diego.</footer>
+</div>
+<script>
+(function(){
+  var root=document.getElementById('b5map'); if(!root) return;
+  var tabs=root.querySelector('.tabs'), buttons=tabs.querySelectorAll('button'), panels=root.querySelectorAll('.career');
+  tabs.hidden=false;
+  function show(key){
+    panels.forEach(function(p){p.style.display=(key==='all'||p.dataset.career===key)?'':'none';});
+    buttons.forEach(function(b){b.setAttribute('aria-pressed', b.dataset.career===key?'true':'false');});
+    report();
+  }
+  function report(){ if(window.parent!==window){ window.parent.postMessage({b5mapHeight: Math.ceil(root.getBoundingClientRect().height)}, '*'); } }
+  buttons.forEach(function(b){b.addEventListener('click', function(){show(b.dataset.career);});});
+  var start=(location.hash||'').replace('#b5-','');
+  var keys=[].map.call(panels,function(p){return p.dataset.career;});
+  show(keys.indexOf(start)>=0?start:keys[0]);
+  window.addEventListener('load', report); window.addEventListener('resize', report);
+})();
+</script>

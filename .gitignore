@@ -9,6 +9,8 @@ _site/
 # Quarto render artifacts that sometimes land next to .qmd files (esp. on Synology Drive)
 **/*_files/
 docs/**/*.html
+# ...except hand-written HTML partials that a .qmd includes (source, not render output)
+!docs/**/_*-fragment.html
 
 # Local Netlify folder
 .netlify

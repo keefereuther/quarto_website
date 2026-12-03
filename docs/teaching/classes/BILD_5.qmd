@@ -54,6 +54,12 @@ Activities run in your browser or in the PDF annotator — no installs required 
 
 ---
 
+## After BILD 5
+
+[Biology careers and research methods](bild_5-labs/careers-map.qmd): a map from the BILD 5 toolkit to the study designs, statistical methods, and tools used on nine career paths.
+
+---
+
 ## Syllabus
 
 ```{=html}

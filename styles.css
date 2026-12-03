@@ -531,3 +531,41 @@ main:has(.lab-hero) {
   overflow-wrap: anywhere;
   word-break: break-word;
 }
+
+/* BILD 5 careers map (docs/teaching/classes/bild_5-labs/careers-map.qmd).
+   The map carries its own stylesheet in _careers-map-fragment.html, written for a
+   standalone page, and that file is not edited here. These rules fit it to this site.
+   They use #b5map so they outrank the fragment's .b5map rules, which load later. */
+
+/* Dark theme: the map keeps its light card, so its headings keep its dark ink. */
+#b5map h2,
+#b5map h3 {
+  color: var(--ink);
+}
+
+/* Long source URLs and link names wrap instead of pushing the page sideways. */
+#b5map {
+  container: b5map / inline-size;
+  overflow-wrap: break-word;
+}
+
+#b5map .sources a {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 480px) {
+  #b5map .stat a {
+    white-space: normal;
+  }
+}
+
+/* The five-question row needs about 790px. The fragment only drops it below five
+   columns at an 820px viewport, but the sidebar and page margins make the map
+   narrower than that on wider windows too, so size it by the map's own width. */
+@media (min-width: 821px) {
+  @container b5map (max-width: 800px) {
+    #b5map .g5 {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+}

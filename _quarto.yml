@@ -66,6 +66,8 @@ website:
       contents:
         - text: "Course overview"
           href: docs/teaching/classes/BILD_5.qmd
+        - text: "Biology careers and research methods"
+          href: docs/teaching/classes/bild_5-labs/careers-map.qmd
         - section: "Coding activities"
           contents:
             - text: "Coding 1 — Can Humans Choose Randomly?"

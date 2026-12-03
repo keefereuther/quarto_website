@@ -1,0 +1,15 @@
+---
+title: "Biology careers and research methods"
+page-layout: full
+toc: false
+anchor-sections: false
+---
+
+<!--
+The map is included as part of this page. Keep _careers-map-fragment.html in the same
+folder as this file. The page title above replaces the map's own heading.
+-->
+
+```{=html}
+{{< include _careers-map-fragment.html >}}
+```
