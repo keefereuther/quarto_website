@@ -1,12 +1,12 @@
 ---
 title: "AI in Education in the News: week of December 7, 2026"
-description: "An AAUP report on faculty and AI, a Carnegie Mellon trial of AI help in a proof-based math course, and a Google and Eedi trial of supervised AI tutoring."
+description: "A report on faculty and AI from the American Association of University Professors, a Carnegie Mellon trial of AI help in a proof-based math course, and a Google and Eedi trial of supervised AI tutoring."
 date: 2026-12-07
 categories:
   - Newsletter
 ---
 
-Faculty and student voices lead this week. The AAUP released a report on AI in higher education built from an open-ended survey of its members, and a teaching consultant at the University of Oregon writes about what 334 undergraduates said about AI policies. The research section has three studies that are not yet peer reviewed, including a Carnegie Mellon trial in a proof-based math course and a second biology writing-feedback preprint from Michigan State, plus a journal article on how physiotherapy students check AI output. No tool updates cleared the bar this week. There are four new dates and one reminder at the end.
+Faculty and student perspectives lead this week, with a new report from the American Association of University Professors (AAUP) and an essay on how students think about AI policies. The research section has four studies, three of them not yet peer reviewed. Two new dates and one reminder are at the end.
 
 ## Reports, policy, and guidance
 
@@ -14,7 +14,7 @@ Faculty and student voices lead this week. The AAUP released a report on AI in h
 
 *AAUP Committee on Technology and Higher Education (chair Britt Paris, Rutgers University-New Brunswick). American Association of University Professors, December 2026 (announced 2 December).*
 
-The report draws on an open-ended survey sent in spring 2026 to a random sample of about 2,000 AAUP members, half full-time and half part-time faculty. A little over 200 answered, a response rate of about 10%. Respondents described using AI mostly for routine tasks, to cope with heavier workloads and the loss of support such as teaching assistants and graders, and many said AI undermines critical thinking and student learning. They also reported having little say in their institutions' AI decisions. The report recommends faculty-led AI policy and disclosure of AI contracts and spending. The AAUP is a faculty association and union, and the report states that the responses are not generalizable.
+The American Association of University Professors (AAUP) built this report on an open-ended survey sent in spring 2026 to a random sample of about 2,000 of its members, half full-time and half part-time faculty. A little over 200 answered, a response rate of about 10%. Respondents described using AI mostly for routine tasks, to cope with heavier workloads and the loss of support such as teaching assistants and graders, and many said AI undermines critical thinking and student learning. They also reported having little say in their institutions' AI decisions. The report recommends faculty-led AI policy and disclosure of AI contracts and spending. The AAUP is a faculty association and union, and the report states that the responses are not generalizable.
 
 #### [What Your Students Aren't Telling You About AI](https://www.insidehighered.com/opinion/views/2026/12/01/what-your-students-arent-telling-you-about-ai-opinion)
 
@@ -32,7 +32,7 @@ A survey of 2,500 US hiring decision-makers. About 68% said AI has changed the s
 
 *Sarah Reading. Jisc National Centre for AI blog, 1 December 2026.*
 
-Notes from a one-hour online meetup of 82 people working in UK higher education. The post describes approaches institutions are trying, including assessment planned across a whole programme, capturing students' first thinking by voice, portfolios that document process, and supervision checkpoints. It reports the staffing costs plainly: one module of just under 50 students needed three staff to assess. These are meeting notes with anonymous examples, not research.
+Jisc is the UK's not-for-profit digital, data and technology agency for tertiary education and research, and the HE in the title stands for higher education. These are notes from a one-hour online meetup of 82 people working in UK universities. The post describes approaches institutions are trying, including assessment planned across a whole programme, capturing students' first thinking by voice, portfolios that document process, and supervision checkpoints. It reports the staffing costs plainly: one module of just under 50 students needed three staff to assess. It ends with a list of 20 links and resources shared at the session, among them the University of Sydney's guidance on programme-level assessment and an assessment design toolkit. These are meeting notes with anonymous examples, not research.
 
 ## Research
 
@@ -65,18 +65,6 @@ A preregistered randomized trial with 1,179 secondary school students in Years 8
 A cross-sectional study in which 137 physiotherapy students took a 30-item open-resource clinical reasoning exam that included questions written to catch AI hallucinations; 108 of them used AI. Students who reported cross-checking AI output more often scored higher, although the association weakened once basic knowledge was taken into account. How much students used AI was not positively associated with scores. The study is from a single institution, and checking behavior was self-reported.
 
 ## Opportunities
-
-#### [Virtual conference: Navigating AI in Geoscience Education](https://serc.carleton.edu/geo_ai/navigating_ai_geoscience)
-
-*Science Education Resource Center (SERC) at Carleton College, with NSF support. February 2027, online, free. Applications for full participation close Sunday, December 13, 2026; poster abstracts and share fair proposals are due Tuesday, January 5, 2027.*
-
-Written for Earth science educators, though the page lists no eligibility rule.
-
-#### [Webinar: Co-Creating the AI Campus: A Conversation with College Students](https://www.everylearnereverywhere.org/workshops/)
-
-*Every Learner Everywhere. Wednesday, December 16, 2026, 12 p.m. Mountain (11 a.m. Pacific), online.*
-
-A student panel on how they encounter generative AI in and beyond the classroom and what they want faculty to understand.
 
 #### [Meeting: SABER West 2027](https://saberbio.wildapricot.org/saber-west)
 
