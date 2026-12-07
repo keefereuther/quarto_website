@@ -1,0 +1,99 @@
+---
+title: "AI in Education in the News: week of December 7, 2026"
+description: "An AAUP report on faculty and AI, a Carnegie Mellon trial of AI help in a proof-based math course, and a Google and Eedi trial of supervised AI tutoring."
+date: 2026-12-07
+categories:
+  - Newsletter
+---
+
+Faculty and student voices lead this week. The AAUP released a report on AI in higher education built from an open-ended survey of its members, and a teaching consultant at the University of Oregon writes about what 334 undergraduates said about AI policies. The research section has three studies that are not yet peer reviewed, including a Carnegie Mellon trial in a proof-based math course and a second biology writing-feedback preprint from Michigan State, plus a journal article on how physiotherapy students check AI output. No tool updates cleared the bar this week. There are four new dates and one reminder at the end.
+
+## Reports, policy, and guidance
+
+#### [The State of AI in Higher Education](https://www.aaup.org/reports-publications/aaup-policies-reports/topical-reports/state-ai-higher-education)
+
+*AAUP Committee on Technology and Higher Education (chair Britt Paris, Rutgers University-New Brunswick). American Association of University Professors, December 2026 (announced 2 December).*
+
+The report draws on an open-ended survey sent in spring 2026 to a random sample of about 2,000 AAUP members, half full-time and half part-time faculty. A little over 200 answered, a response rate of about 10%. Respondents described using AI mostly for routine tasks, to cope with heavier workloads and the loss of support such as teaching assistants and graders, and many said AI undermines critical thinking and student learning. They also reported having little say in their institutions' AI decisions. The report recommends faculty-led AI policy and disclosure of AI contracts and spending. The AAUP is a faculty association and union, and the report states that the responses are not generalizable.
+
+#### [What Your Students Aren't Telling You About AI](https://www.insidehighered.com/opinion/views/2026/12/01/what-your-students-arent-telling-you-about-ai-opinion)
+
+*Ali Söken (University of Oregon). Inside Higher Ed, opinion, 1 December 2026.*
+
+An opinion essay built on the author's own study with Jenefer Husman: a survey of 334 undergraduates, 10 interviews, and a student panel. They sort students into skeptics (24%), enthusiasts (23%), and pragmatists who decide case by case (54%). Only one of the ten interviewees felt comfortable asking an instructor to clarify an AI policy. The essay argues that students want guidance tied to specific tasks, along with the reasoning behind a policy. The underlying study is not linked, and the essay does not say where the students were sampled.
+
+#### [What Employers Value: College Degrees, Human Skills and Hiring in the Age of AI](https://www.luminafoundation.org/resource/college-degrees-human-skills-and-hiring-in-the-age-of-ai/)
+
+*Lumina Foundation and Gallup. 2 December 2026.*
+
+A survey of 2,500 US hiring decision-makers. About 68% said AI has changed the skills they look for in entry-level hires. Only 30% rated the ability to use AI tools as very important, compared with 83% for communication, and 48% said entry-level workers who are strong in critical thinking are difficult to find. Most (73%) expect college degrees to keep or increase their value because of AI. The results are unweighted.
+
+#### [November HE AI community meetup: AI and assessment](https://nationalcentreforai.jiscinvolve.org/wp/2026/12/01/november-he-ai-community-meetup-ai-and-assessment/)
+
+*Sarah Reading. Jisc National Centre for AI blog, 1 December 2026.*
+
+Notes from a one-hour online meetup of 82 people working in UK higher education. The post describes approaches institutions are trying, including assessment planned across a whole programme, capturing students' first thinking by voice, portfolios that document process, and supervision checkpoints. It reports the staffing costs plainly: one module of just under 50 students needed three staff to assess. These are meeting notes with anonymous examples, not research.
+
+## Research
+
+### Biology education
+
+#### [Biology Undergraduates Use of AI-Enabled Feedback to Revise Scientific Writing: Recipience and Barriers](https://www.biorxiv.org/content/10.64898/2026.10.19.760216v1)
+
+*Weston M, Long T (corresponding author at Michigan State University). bioRxiv, 23 October 2026. Preprint, not peer reviewed.*
+
+A qualitative case study of two student teams revising research proposals after receiving feedback their instructor developed with AI assistance. Each team addressed about half of the feedback comments. They acted on the parts that were easy to act on, were inconsistent in adding the reasoning the feedback asked for, and struggled with comments that required evaluating their own work. This is a companion to the interview study in last week's issue, and it covers two teams in one course.
+
+### Broader
+
+#### [Supporting or Replacing Students' Reasoning? Cognitive Offloading in AI-Assisted Proof Learning](https://arxiv.org/abs/2610.31481)
+
+*Chen E, Judicke S, Beigh K, and 18 co-authors (study conducted at Carnegie Mellon University). arXiv:2610.31481, 23 October 2026. Preprint, not peer reviewed.*
+
+In an undergraduate proof-based math course, students were randomly given earlier or later access to an AI chatbot and a homework feedback tool; 153 of the 308 students consented to the study. While only the early group had access, its homework scores were 2.56 points higher, but exam scores did not differ. Once everyone had access, each additional 100 chatbot messages was associated with an exam score about 3 points lower. The feedback tool, which required students to submit their own proof attempt first, showed no such association. The link between chatbot use and exam scores is correlational, since students chose how much to use it, and the study covers one course.
+
+#### [Measuring the impact of AI tutoring, from near transfer to standardised tests: An expanded RCT in UK mathematics classrooms](https://services.google.com/fh/files/misc/learnlm_oct26.pdf)
+
+*LearnLM Team, Google, and Eedi. Technical report, 29 October 2026. Not peer reviewed. Google is studying its own model with a commercial partner.*
+
+A preregistered randomized trial with 1,179 secondary school students in Years 8 to 10 at 10 UK state schools over 10 weeks. It compared human tutors, two versions of an AI tutor whose every message was reviewed by a human tutor before a student saw it, and the platform's standard remediation. Students fixed their immediate mistake about 57% of the time with either the human or the AI tutors, against 43.4% with standard remediation, and tutors approved 94.7% of the AI's drafts unchanged. On a standardized math test, neither kind of tutoring showed a clear advantage over standard remediation. The students are K-12, and the results do not describe an unsupervised chatbot.
+
+#### [Verification Behavior and Metacognitive Calibration in AI-Assisted Clinical Reasoning Among Physiotherapy Students: Cross-Sectional, 3-Group Comparative Study](https://doi.org/10.2196/105832)
+
+*Kurç D, Dansuk E, Tunalı AN (Istanbul Medipol University). JMIR Medical Education 12:e105832, 27 November 2026.*
+
+A cross-sectional study in which 137 physiotherapy students took a 30-item open-resource clinical reasoning exam that included questions written to catch AI hallucinations; 108 of them used AI. Students who reported cross-checking AI output more often scored higher, although the association weakened once basic knowledge was taken into account. How much students used AI was not positively associated with scores. The study is from a single institution, and checking behavior was self-reported.
+
+## Opportunities
+
+#### [Virtual conference: Navigating AI in Geoscience Education](https://serc.carleton.edu/geo_ai/navigating_ai_geoscience)
+
+*Science Education Resource Center (SERC) at Carleton College, with NSF support. February 2027, online, free. Applications for full participation close Sunday, December 13, 2026; poster abstracts and share fair proposals are due Tuesday, January 5, 2027.*
+
+Written for Earth science educators, though the page lists no eligibility rule.
+
+#### [Webinar: Co-Creating the AI Campus: A Conversation with College Students](https://www.everylearnereverywhere.org/workshops/)
+
+*Every Learner Everywhere. Wednesday, December 16, 2026, 12 p.m. Mountain (11 a.m. Pacific), online.*
+
+A student panel on how they encounter generative AI in and beyond the classroom and what they want faculty to understand.
+
+#### [Meeting: SABER West 2027](https://saberbio.wildapricot.org/saber-west)
+
+*Society for the Advancement of Biology Education Research. Saturday and Sunday, January 16-17, 2027, UC Irvine, in person. Regular registration ends Tuesday, December 22, 2026; late registration ends Monday, January 11, 2027.*
+
+The regional biology education research meeting. It is not specific to AI. Poster abstracts are accepted with registration.
+
+#### [Webinar: TL Snapshots: Learning Analytics in Practice](https://events.educause.edu/webinar/2027/tl-snapshots-learning-analytics-in-practice)
+
+*EDUCAUSE. Tuesday, February 9, 2027, 2 to 3 p.m. Eastern (11 a.m. to noon Pacific), online.*
+
+Six short practice-based talks on how staff at six institutions are using AI to support learning.
+
+#### [Reminder: ABLE 2027 mini workshop proposals](https://www.ableweb.org/able-news/able-dates-deadlines)
+
+*Association for Biology Laboratory Education. Proposals due Thursday, December 31, 2026.*
+
+---
+
+The summaries above were drafted with AI and reviewed by Keefe Reuther. Read the original before you cite or act on anything here.
