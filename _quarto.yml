@@ -51,7 +51,7 @@ website:
           - href: docs/scholarship/presentations.qmd
             text: Presentations
           - href: docs/genai/tools/index.qmd
-            text: AI Tools
+            text: Tools
           - href: docs/genai/community/index.qmd
             text: AI Community
       - href: docs/newsletter/index.qmd

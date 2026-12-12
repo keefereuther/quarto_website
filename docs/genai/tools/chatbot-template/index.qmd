@@ -1,0 +1,20 @@
+---
+title: "Embeddable Chatbot Template"
+---
+
+**A modular, password-protected chatbot you can customize and deploy for your course.**
+
+A flexible chatbot template built for teaching and learning. You configure everything — the AI's personality, opening message, and subject focus — by editing a single plain-text settings file. No coding required. Password-protected so only your students can use it. Works with both OpenAI (GPT) and Anthropic (Claude) models.
+
+- **Models:** GPT or Claude — your choice; set in the config file. API key goes in your Space's private settings (never visible to students)
+- **Setup:** Fork the Space on Hugging Face → edit the config file to set your prompt, model, and opening message → add your API key → set a password. Done.
+- **Embed:** Paste the Space URL into an iframe in Canvas, Moodle, or any LMS, or share the direct link
+- **License:** GNU GPL v3.0 — free and open-source
+
+[**View the Template**](https://huggingface.co/spaces/keefereuther/ST_basebot){.btn .btn-primary}
+
+::: {.callout-tip appearance="simple"}
+**New to Hugging Face or API keys?** Watch: [How to Set Up Your OpenAI Account & API Key](https://www.youtube.com/watch?v=QiJ6cWm9Dx4&t=5s) · [Custom AI Chatbots for Educators](https://www.youtube.com/watch?v=iMlOTSYLK2k)
+:::
+
+[**Back to all tools**](../index.qmd){.btn .btn-outline-secondary}

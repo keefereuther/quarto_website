@@ -19,7 +19,7 @@ If you're working on a teaching or learning project and need someone on the AI s
 
 ## Help installing or adapting my web apps
 
-My tools ([Schema Study](/docs/genai/tools/index.qmd), AI Personas, the embeddable chatbot template) are designed to be set up without coding, but "no coding required" and "zero friction" aren't the same thing. If you're stuck on a Hugging Face fork, an API key, an LMS embed, or adapting a tool for your course, send me an email and I'll help you get it running.
+My tools ([Schema Study](/docs/genai/tools/schema-study/index.qmd), AI Personas, the embeddable chatbot template) are designed to be set up without coding, but "no coding required" and "zero friction" aren't the same thing. If you're stuck on a Hugging Face fork, an API key, an LMS embed, or adapting a tool for your course, send me an email and I'll help you get it running.
 
 ## Joining the lab
 
