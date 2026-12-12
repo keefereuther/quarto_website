@@ -17,4 +17,4 @@ Highlights from the piece:
 - The app is **free, open-source, and no-code** — instructors upload a spreadsheet of course terms and context; the full institutional cost in our pilot was about **$177 for roughly 300 students** over 11 weeks
 - **72% of students** in the published pilot said they would reuse Schema Study in another biology course
 
-Instructors who want to set up their own copy can start on the [Schema Study tools page](/docs/genai/tools/index.html).
+Instructors who want to set up their own copy can start on the [Schema Study tools page](/docs/genai/tools/schema-study/index.html).

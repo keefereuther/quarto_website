@@ -1,0 +1,24 @@
+---
+title: "Practice with Prompting: AI Personas"
+---
+
+**Pre-built AI personas for exploring how AI works — no prompt writing needed.**
+
+This tool gives students and instructors a set of ready-to-use AI conversation partners with distinct personalities and teaching styles: a Socratic Tutor, AI Coach, AI Mentor, AI Teammate, AI Simulator, and more. Students can jump straight into a conversation without knowing anything about prompts. Instructors who want to go deeper can also write their own custom system instructions to create a new persona from scratch.
+
+This is a great tool for AI literacy activities — have students talk to two or three different personas with the same question and compare the responses. What changed? Why? That discussion teaches more about how AI works than any lecture.
+
+- **Models:** GPT 5.4 Mini, GPT 5.4, GPT 4.1, and Claude Sonnet — selectable in the app
+- **Setup:** To deploy your own copy, fork the Space on Hugging Face and add your API key (OpenAI or Anthropic) to the Space secrets. No coding needed. Works just like Schema Study.
+- **Embed:** Embed via iframe in any LMS or course page, or share the Space URL directly
+- **License:** GNU GPL v3.0 — free and open-source
+- **Coming soon:** An evaluation version where users can plug in their own API key directly in the app — no forking required
+
+[**Launch AI Personas**](https://huggingface.co/spaces/keefereuther/AI_Personas){.btn .btn-primary}
+
+::: {.callout-tip appearance="simple"}
+**New to AI tools for teaching?** Start with these short tutorials before diving in:
+[How to Set Up Your OpenAI Account & API Key](https://www.youtube.com/watch?v=QiJ6cWm9Dx4&t=5s) · [Custom AI Chatbots for Educators](https://www.youtube.com/watch?v=iMlOTSYLK2k)
+:::
+
+[**Back to all tools**](../index.qmd){.btn .btn-outline-secondary}

@@ -1,0 +1,50 @@
+---
+title: "Schema Study"
+---
+
+**An AI-powered study coach for biology students — no coding required to set up.**
+
+Schema Study turns your course term list into a Socratic AI tutor. Students pick a term and enter a guided conversation: the AI asks questions, pushes for reasoning, and withholds direct answers until the student works toward them. You set it up in under two hours by uploading a spreadsheet of your terms and adding your OpenAI API key — no programming needed.
+
+- **Models:** Any OpenAI model — choose in settings. Recent options include GPT-5.4, GPT-5.4 mini, GPT-5.2, and GPT-4.1
+- **UCSD / TritonAI:** If you're affiliated with UCSD and want to use TritonAI's protected models, email [kdreuther@ucsd.edu](mailto:kdreuther@ucsd.edu) separately and I can help build it that way
+- **Setup:** Create a free Hugging Face account → fork the Space → upload your terms CSV → add your OpenAI API key → set a class password. Full step-by-step instructions are in the User Manual (S2 below).
+- **Embed:** Paste the Space URL into an iframe in Canvas, Moodle, or any LMS, or share the direct link with students
+- **License:** GNU GPL v3.0 — free and open-source forever
+- **Research-backed:** Used by 1000s of students for over two years; see published findings below
+
+[**Launch Schema Study (password protected)**](https://huggingface.co/spaces/keefereuther/Schema_Study){.btn .btn-outline-secondary}
+[**Preview Version**](https://huggingface.co/spaces/keefereuther/Schema_Study_Preview){.btn .btn-primary}
+[**Fork & Customize**](https://huggingface.co/spaces/keefereuther/Schema_Study/tree/main){.btn .btn-outline-secondary}
+[**Socratic Tutor Instructions**](socratic-tutor-prompt.qmd){.btn .btn-outline-secondary}
+
+## Downloads & Resources
+
+::: {.callout-important appearance="minimal"}
+**New to Schema Study? Start with the User Manual.**
+The S2 User Manual walks you through every step of setting up your own copy — from creating a Hugging Face account to embedding it in Canvas. Download it first.
+
+[{{< fa file-pdf >}} **S2 — User Manual (PDF)**](S2_user_manual.pdf){.btn .btn-success download="S2_SchemaStudy_UserManual"}
+:::
+
+| | Resource | Description |
+|---|---|---|
+| [{{< fa external-link-alt >}} Read online](https://qubeshub.org/community/groups/coursesource/publications?id=5776) | **Published Paper** | Reuther et al. (2026), *CourseSource* — open access on QUBESHub |
+| [{{< fa robot >}} View](socratic-tutor-prompt.qmd) | **Socratic Tutor System Instructions** | Full system prompt for Pliny, Schema Study's Socratic AI tutor |
+| [{{< fa file-csv >}} Download](S1_terms_example.csv){download="S1_terms_example"} | **S1 — Example Terms CSV** | Template spreadsheet to build your own term list |
+| [{{< fa file-pdf >}} Download](S2_user_manual.pdf){download="S2_SchemaStudy_UserManual"} | **S2 — User Manual** | Full instructor setup guide (start here) |
+| [{{< fa file-word >}} Download](S3_student_activities.docx){download="S3_student_activities"} | **S3 — Student Activities** | Ready-to-use classroom activities |
+| [{{< fa file-word >}} Download](S4_student_surveys.docx){download="S4_student_surveys"} | **S4 — Student Surveys** | Pre/post survey instruments used in the research |
+| [{{< fa fa-file-powerpoint >}} Download](S5_teaching_slides.pptx){download="S5_teaching_slides"} | **S5 — Teaching Slides** | Slides for introducing Schema Study to your class |
+| [{{< fa file-word >}} Download](S6_workshop_surveys.docx){download="S6_workshop_surveys"} | **S6 — Workshop Surveys** | Survey instruments for instructor-facing workshops |
+
+{{< include ../../../../_includes/schema-study-stats.md >}}
+
+{{< include ../../../../_includes/schema-study-citation.md >}}
+
+::: {.callout-tip appearance="simple"}
+**New to AI tools for teaching?** Start with these short tutorials before diving in:
+[How to Set Up Your OpenAI Account & API Key](https://www.youtube.com/watch?v=QiJ6cWm9Dx4&t=5s) · [Custom AI Chatbots for Educators](https://www.youtube.com/watch?v=iMlOTSYLK2k)
+:::
+
+[**Back to all tools**](../index.qmd){.btn .btn-outline-secondary}

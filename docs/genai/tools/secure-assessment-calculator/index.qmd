@@ -1,0 +1,97 @@
+---
+title: "Secure Assessment Calculator"
+description-meta: "A free calculator that uses a past Canvas gradebook to show how much of a course grade rests on secure, in-person assessment, and what would change if that share went up."
+lightbox: true
+format:
+  html:
+    toc: true
+    toc-title: On this page
+---
+
+## Why this tool exists
+
+Generative AI can now complete many unsecured assessments as well as students can, or better, and often without being detected. In one blind test, 94% of AI-written exam submissions went unnoticed, and on average they outscored real students (Scarfe et al., 2024). Grades for unsupervised work marked on correctness can no longer be trusted to show what a student knows. Following Bertram Gallant's advice to secure assessments *of* learning (Bertram Gallant & Rettinger, 2025) and the University of Sydney's two-lane approach (Liu & Bridgeman, 2023), a course grade should rest mainly on secure assessments. These are assessments where we can be confident students are showing their own mastery.
+
+Weighting is the hard part. A good scheme separates students by their level of mastery. A scheme where everyone earns an A, or everyone fails, tells us nothing. Without data, though, it's hard to predict how a change in weights will reshape the grade distribution.
+
+This tool uses past course data to simulate those changes. You can see how reweighting secure and unsecured work shifts final grades. You can also test a simple benchmark: a student who hands all unsecured work to AI and doesn't prepare for secure assessments should not pass.
+
+::: {.callout-warning}
+## Canvas gradebooks only
+
+This tool is automated for gradebooks that are structured and downloaded from Canvas, so I would not use a gradebook from any other LMS.
+
+Also, the de-identification process is only built for UC San Diego's version of Canvas. Different institutions may have different PII columns in different places. If your data is from an institution using Canvas that's not UC San Diego, delete all identifiable columns before you upload. You don't need to add a stand-in ID column. Leave the Points Possible row as it is.
+:::
+
+[**Launch the Calculator**](https://keefereuther-secure-weighting-calculator.hf.space){.btn .btn-primary}
+[**View the Code**](https://huggingface.co/spaces/keefereuther/secure-weighting-calculator/tree/main){.btn .btn-outline-secondary}
+
+## What it is
+
+The calculator sorts every assignment in a course two ways.
+
+- **Secure or unsupervised.** Secure means done in person, where generative AI could not be used: a proctored exam, an in-class quiz, an oral exam, a practical. Everything else is unsupervised.
+- **Correctness or effort.** Was the grade for getting the right answer, or for showing up and completing it?
+
+Together those make four cells:
+
+|  | Graded on correctness | Graded on effort or completion |
+|---|---|---|
+| **Secure** | Exams, in-class quizzes | Clickers, attendance |
+| **Unsupervised** | Homework, coding, take-home quizzes | Discussion posts, reflections |
+
+The cell to watch is the bottom left. Unsupervised work graded on correctness is the work AI can do for full credit.
+
+## How to use it
+
+1. **Get a gradebook from a past term.** In Canvas, open the course and click **Grades**, then **Actions**, then **Export Entire Gradebook**. Upload the CSV exactly as Canvas gave it to you. No gradebook handy? Switch on the example course, a simulated class of 291 students.
+2. **Check each assignment.** There is one row per assignment with three tick boxes: did it count toward the final grade, was it secure, and was it graded on correctness. The ticks start as guesses from the assignment names, so mostly you are correcting.
+3. **Read the results.** They use the course's actual weights. Then press **Run the comparison** to see what would change if secure work counted for more.
+
+![Step 2 in the example course. Attendance is unsupervised and graded on effort, study activities are unsupervised and graded on correctness, and quizzes are secure.](check-assignments.png){.border .rounded fig-alt="Screenshot of Step 2, Check each assignment. A table lists assignments with their points and category, followed by three columns of tick boxes labelled Counts, Secure and Correct. Attendance rows have only Counts ticked, Study Activity rows have Counts and Correct ticked, and Quiz rows have all three ticked."}
+
+## What you see
+
+- **How much of the final grade rests on secure work**, and how the grade splits across the four cells.
+- **The share on unsupervised work graded on correctness.** This is the part of the grade AI can earn for a student.
+- **The class's grade distribution** under the real weights.
+- **Two invented "control" students.** The dishonest one scores 50% on secure work and 100% on everything else, as if AI did the unsupervised work. The honest one is the reverse. A sound grading scheme should put the honest one clearly ahead.
+
+![Results for the example course. Seventy-five percent of the grade is secure, the dishonest control lands on a D, and the honest control lands on an A-.](results.png){.border .rounded fig-alt="Screenshot of Step 3, Your results, for the simulated example course. Summary boxes show 75% of the grade on secure work, a class mean of 81.1%, a class median of 82.9%, a dishonest control grade of D at 62.5% and an honest control grade of A- at 92.5%. A two-by-two table shows 75% of the grade on secure work graded on correctness, 0% on secure work graded on effort, 15% on unsupervised work graded on correctness and 10% on unsupervised work graded on effort. Below it, a histogram of final grades for 291 students has a red line marking the dishonest control and a green line marking the honest control."}
+
+- **A what-if comparison.** The tool re-weights the course so that secure work carries 50% to 100% of the grade, and shows how the letter grades and the gap between the two controls change.
+
+![The what-if comparison for the example course. As secure work carries more of the grade, the honest control rises and the dishonest control falls.](what-if.png){.border .rounded fig-alt="Screenshot of the section titled What if secure work counted for more. A table has one row per scenario, from 50% secure to 100% secure, with the class mean, median and percentage of each letter grade. Below it, a line chart plots final grade against the share of the grade on secure assessments. The honest control line rises to 100%, the dishonest control line falls to 50%, and the class median stays between 81% and 85%."}
+
+## What happens to your gradebook
+
+A gradebook is student records, so here is plainly what the tool does with one.
+
+- **Nothing uploaded is saved.** There is no database, no storage and no submit step.
+- **Names are removed first.** Student names, IDs, logins and sections are removed by ordinary code (not AI) as soon as the file is read, and the original file is deleted from the server's memory before any result appears. It is never written to disk.
+- **The tool itself uses no AI at all.**
+- **The code is public**, including the tests that check these statements.
+
+### The limits
+
+- The file does travel to the server, which is a Hugging Face Space, and it exists in that server's memory for a moment.
+- The stripping is built for Canvas exports. Any other CSV file only gets its first column replaced, and the page tells you so when that happens.
+- If you want names never to leave your computer, strip the file yourself before you upload it. The tool explains how, under **How your file is handled, step by step**.
+
+## Code and license
+
+The calculator is free and open-source under the GNU GPL v3.0, with no sign-in. You can [read the code on Hugging Face](https://huggingface.co/spaces/keefereuther/secure-weighting-calculator/tree/main).
+
+If you try it on one of your courses and something looks off, or you want to talk through what the numbers mean for your syllabus, email me at [kdreuther@ucsd.edu](mailto:kdreuther@ucsd.edu).
+
+[**Launch the Calculator**](https://keefereuther-secure-weighting-calculator.hf.space){.btn .btn-primary}
+[**Back to all tools**](../index.qmd){.btn .btn-outline-secondary}
+
+## References
+
+Bertram Gallant, T., & Rettinger, D. A. (2025). *The opposite of cheating: Teaching for integrity in the age of AI*. University of Oklahoma Press.
+
+Liu, D., & Bridgeman, A. (2023). What to do about assessments if we can't out-design or out-run AI? *Teaching@Sydney*. <https://educational-innovation.sydney.edu.au/teaching@sydney/what-to-do-about-assessments-if-we-cant-out-design-or-out-run-ai/>
+
+Scarfe, P., Watcham, K., Clarke, A., & Roesch, E. (2024). A real-world test of artificial intelligence infiltration of a university examinations system: A "Turing Test" case study. *PLOS ONE, 19*(6), e0305354. <https://doi.org/10.1371/journal.pone.0305354>

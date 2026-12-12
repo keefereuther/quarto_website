@@ -44,8 +44,8 @@ listing:
 
   <nav class="lab-nav-grid" aria-label="Site sections">
     <a href="/docs/genai/tools/index.html" class="lab-nav-card">
-      <span class="lab-nav-card-title">AI Tools and Curricular Design</span>
-      <span class="lab-nav-card-desc">Resources for instructors interested in AI literacy</span>
+      <span class="lab-nav-card-title">Teaching and Learning Tools</span>
+      <span class="lab-nav-card-desc">Free, open-source tools for your course, with and without AI</span>
     </a>
     <a href="/docs/teaching/index.html" class="lab-nav-card">
       <span class="lab-nav-card-title">Teaching</span>
