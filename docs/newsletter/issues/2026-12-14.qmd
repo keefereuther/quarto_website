@@ -42,9 +42,9 @@ An interview study with 55 of the 275 undergraduates in a large upper-level phys
 
 #### [Code similarity does not establish incompetence: longitudinal evidence from generative AI-assisted programming](https://link.springer.com/article/10.1186/s40594-026-00667-2)
 
-*Du Y. International Journal of STEM Education 13:75, 2026.*
+*Du Y (University of Cambridge). International Journal of STEM Education 13:75, December 2026.*
 
-A secondary analysis of a public dataset from one undergraduate AI course over two semesters, in which 203 students used a ChatGPT-based course assistant. The study measured how closely the code students submitted resembled code the assistant had given them. In the pooled data, higher similarity went with somewhat lower coursework scores, but the link was smaller and uncertain when each student was compared with their own earlier work, and similarity did not reliably improve predictions of exam performance. The author concludes that similarity to AI output is not a dependable stand-alone sign of what a student can do, and that assessment should separate assisted work from independently demonstrated understanding. The design is observational and covers one course and one AI model.
+A secondary analysis of StudyChat, a public dataset from one undergraduate artificial intelligence course over two semesters (fall 2024 and spring 2025), in which 203 students used a ChatGPT-based course assistant. The study measured how closely the code each student submitted resembled code the assistant had given them. The assistant's code resembled the student's own submission about 20 percentage points more than it resembled classmates' submissions on the same assignment. In the pooled data, higher similarity went with lower coursework marks, but the link was smaller and uncertain when each student was compared with themselves across assignments, and adding similarity did not consistently improve predictions of exam marks. The author concludes that similarity cannot show whether a student checked and adapted the code or accepted it uncritically, so it should not stand alone as evidence of what a student can do. The design is observational, and the submissions had no timestamps or version histories.
 
 ## Tools and product updates
 
