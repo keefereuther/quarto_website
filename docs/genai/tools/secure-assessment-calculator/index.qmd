@@ -77,7 +77,7 @@ A gradebook is student records, so here is plainly what the tool does with one.
 
 - The file does travel to the server, which is a Hugging Face Space, and it exists in that server's memory for a moment.
 - The stripping is built for Canvas exports. Any other CSV file only gets its first column replaced, and the page tells you so when that happens.
-- If you want names never to leave your computer, strip the file yourself before you upload it. The tool explains how, under **How your file is handled, step by step**.
+- If you want names never to leave your computer, strip the file yourself before you upload it. The tool explains how in a note above its upload box.
 
 ## Code and license
 
