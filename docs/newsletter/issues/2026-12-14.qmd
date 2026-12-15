@@ -1,0 +1,71 @@
+---
+title: "AI in Education in the News: week of December 14, 2026"
+description: "A Jisc side-by-side comparison of the five main AI chatbots, a study of what code similarity can and cannot say about students who program with AI, and new Study and Learn options in Microsoft Copilot."
+date: 2026-12-14
+categories:
+  - Newsletter
+---
+
+A quiet week before the holidays, so this one is short. Jisc put the five main chatbots side by side by feature, and two Inside Higher Ed pieces look at who is paying for AI on campus and who is behind the AI webinars filling our inboxes. The research section has a new preprint from Arizona State on what instructors do that gets students to put in real effort, and a journal article on what code similarity can and cannot tell you about students who program with AI. One Microsoft update and two dates are at the end.
+
+## Reports, policy, and guidance
+
+#### [Comparing the features of ChatGPT, Copilot, Claude, Gemini and Grok](https://nationalcentreforai.jiscinvolve.org/wp/2026/12/07/comparing-the-features-of-chatgpt-copilot-claude-gemini-and-grok/)
+
+*Michael Webb. Jisc National Centre for AI blog, 7 December 2026.*
+
+Jisc is the UK's not-for-profit digital, data and technology agency for tertiary education and research. This post, the second in a short series, compares what the five chatbot product families can do, with tables for basic features, workspaces, tools that act on a user's behalf, and making and sharing content, plus separate tables for education features such as study modes and lesson-planning tools. The author concludes that the products are converging on similar features and that the education features are shifting from student study modes toward tools for staff. It is a snapshot as of December 3, 2026, built from hands-on use and vendor documentation; it covers features, not how well the underlying models perform, and some entries are marked as unavailable in the UK. (Disclosure: I draft this newsletter with Claude, one of the five products compared here.)
+
+#### [Just Another Tuesday: AI and the Never-Ending Battle for Our Attention](https://www.insidehighered.com/opinion/views/2026/12/08/ai-and-never-ending-battle-our-attention-opinion)
+
+*Brad Tuttle (University of Connecticut). Inside Higher Ed, opinion, 8 December 2026.*
+
+An opinion essay by a journalism professor who sat in on three webinars about AI in higher education in October. One, hosted by professors urging resistance to AI, drew more than 700 people and was not recorded. One, sponsored by the parent company of Grammarly, drew about two dozen and ended with a poll asking whether attendees wanted a sales meeting. The third, sponsored by a courseware company, had faculty sharing rubrics and assignments with no sales pitch. He notes that speakers at such events may be paid or hold a stake in the product, and concludes that instructors and students have a hard time knowing whom to trust. The essay presents no data.
+
+#### [New in AI: Philanthropists Fund Higher Ed's AI Explorations](https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/12/09/new-ai-philanthropists-fund-higher-eds-ai)
+
+*Kathryn Palmer. Inside Higher Ed, 9 December 2026.*
+
+A news roundup on foundation money for campus AI work. The Gates Foundation awarded nearly \$2 million to 13 colleges and universities, \$150,000 each, chosen from 243 applications in 45 states; the recipients include Arizona State University and Dallas College. In late November, Lilly Endowment awarded nearly \$292 million to 35 colleges and universities in Indiana, in grants of \$2.5 million to \$25 million, for work that includes curricula, ethics, governance, and faculty and staff development. The article also notes a new faculty-led AI institute at New York University and a university-wide AI center at Georgia State University.
+
+## Research
+
+### Biology education
+
+#### [Using causal mapping to document the perceived relationship between instructor practices and undergraduate student effort in an active-learning science course](https://www.biorxiv.org/content/10.64898/2026.12.09.772686v1)
+
+*Edwards BA, Fenton Hudspeth KE, Budhiraja M, Kamil ZM, Kaur J, Brownell SE, Cooper KM (Research for Inclusive STEM Education Center, Arizona State University). bioRxiv, 11 December 2026. Preprint, not peer reviewed.*
+
+An interview study with 55 of the 275 undergraduates in a large upper-level physiology course in the United States. The authors argue that generative AI and phones have made it easy for students to fake engagement, even on in-class polling questions and group work, which they call "artificial effort," and they ask whether instructor practices can motivate authentic effort instead. The instructor used six practices: using student names, getting to know the class, sharing information about herself, supporting student mental health, collecting and acting on student feedback, and creating chances for students to interact with her. Students said these led them to pay attention and engage in class, try harder, seek help, and attend, and they traced this to seeing the instructor as caring, approachable, and human and to feeling that they mattered. The interviews were about the instructor's practices, not about students' AI use, and the study covers one course taught by one instructor.
+
+### Broader
+
+#### [Code similarity does not establish incompetence: longitudinal evidence from generative AI-assisted programming](https://link.springer.com/article/10.1186/s40594-026-00667-2)
+
+*Du Y (University of Cambridge). International Journal of STEM Education 13:75, December 2026.*
+
+A secondary analysis of StudyChat, a public dataset from one undergraduate artificial intelligence course over two semesters (fall 2024 and spring 2025), in which 203 students used a ChatGPT-based course assistant. The study measured how closely the code each student submitted resembled code the assistant had given them. The assistant's code resembled the student's own submission about 20 percentage points more than it resembled classmates' submissions on the same assignment. In the pooled data, higher similarity went with lower coursework marks, but the link was smaller and uncertain when each student was compared with themselves across assignments, and adding similarity did not consistently improve predictions of exam marks. The author concludes that similarity cannot show whether a student checked and adapted the code or accepted it uncritically, so it should not stand alone as evidence of what a student can do. The design is observational, and the submissions had no timestamps or version histories.
+
+## Tools and product updates
+
+#### [What's New in Microsoft EDU, December 2026](https://techcommunity.microsoft.com/blog/educationblog/whats-new-in-microsoft-edu---december-2026/4576019)
+
+*Mike Tholfsen. Microsoft Education Blog, 8 December 2026.*
+
+Microsoft's monthly education roundup lists two additions to Study and Learn, the tutoring mode in Copilot Chat. Instructors can now attach Study and Learn to an assignment, which gives students step-by-step support and practice activities such as flashcards and quizzes built from the assignment's content. Students can also attach their own files and get a study guide with an overview, key topics, a glossary, and a quiz; that feature is rolling out through mid-December. The post also covers lesson-planning tools for teachers and repeats last month's announcement of a setting that locks students into Study and Learn. It does not state a cost.
+
+## Opportunities
+
+#### [Save the date: NABT 2027 Professional Development Conference](https://nabt.org/Events-2027-Conference)
+
+*National Association of Biology Teachers. Thursday to Sunday, November 4-7, 2027, Minneapolis, Minnesota, in person. The call for proposals opens in January 2027.*
+
+The annual biology teaching conference. It is not specific to AI, and no proposal deadline is posted yet.
+
+#### [Reminder: SABER West 2027 regular registration](https://saberbio.wildapricot.org/saber-west)
+
+*Society for the Advancement of Biology Education Research. Regular registration ends Tuesday, December 22, 2026. The meeting is January 16-17, 2027, at UC Irvine.*
+
+---
+
+The summaries above were drafted with AI and reviewed by Keefe Reuther. Read the original before you cite or act on anything here.
