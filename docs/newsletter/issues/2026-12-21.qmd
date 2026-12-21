@@ -1,0 +1,63 @@
+---
+title: "AI in Education in the News: week of December 21, 2026"
+description: "An Ithaka S+R interview study on what AI literacy means to Cal State faculty and students, SUNY's proposed rules to protect learning, and a national working paper on AI tools for K-12 teachers."
+date: 2026-12-21
+categories:
+  - Newsletter
+---
+
+A short one for the holiday week. Ithaka S+R asked Cal State faculty and students what "AI literacy" means to them, SUNY's trustees moved on new rules meant to protect learning, and the OECD weighed in on assessment. The research section has a single working paper, a national look at what happened to test scores after school districts bought AI tools for teachers. One model release and two dates are at the end.
+
+## Reports, policy, and guidance
+
+#### [Negotiating AI Literacy: Findings from Faculty and Student Interviews Across the CSU System](https://sr.ithaka.org/publications/negotiating-ai-literacy/)
+
+*Ruby MacDougall and Dylan Ruediger. Ithaka S+R research report, 14 December 2026.*
+
+An interview study. Project teams at 15 California State University campuses interviewed 123 faculty members and 115 students between November 2025 and May 2026 about how they define AI literacy, how AI shows up in their courses, and what support they need. Every faculty member interviewed had a course AI policy, yet students found the policies hard to interpret from one course to the next, and students said they rely on social media more than campus resources for information about AI. Because it is built on interviews, the report describes views and does not measure how common they are.
+
+#### [SUNY Moves to Protect Learning in the AI Era](https://www.insidehighered.com/news/student-success/academic-life/2026/12/16/suny-moves-protect-learning-ai-era)
+
+*Joshua Bay. Inside Higher Ed (news), 16 December 2026.*
+
+A news story about a policy action. On December 15 the State University of New York's Board of Trustees advanced an addendum to the system's AI policy and opened a 45-day comment period. As reported, program assessments would have to show, no later than fall 2027, that students are prepared to use AI without it replacing their learning, and asynchronous online courses would need at least one element that demonstrates learning, such as a synchronous activity or a proctored exam. For 2027-28, campuses would have to spell out AI expectations in syllabi, rely on human review and not on AI detectors alone in misconduct decisions, and require faculty to disclose their own AI use.
+
+#### [Assessing students in an age of AI: Considerations for reshaping practice and policy in higher education](https://www.oecd.org/en/publications/assessing-students-in-an-age-of-ai_880142bc-en.html)
+
+*OECD. OECD Education Spotlights, December 2026.*
+
+A short policy brief on higher education, based on research and expert consultation. It concludes that trying to control AI use across all assessments is unlikely to work and risks harming learning. It suggests that educators rethink learning outcomes, combine different assessment approaches, coordinate assessment across a program, and set clear, fair, and enforceable rules for student AI use, and that policymakers might require programs to include some assessments under controlled conditions.
+
+## Research
+
+### Broader
+
+#### [The Effects of Teacher-Facing Generative AI: National K-12 Evidence](https://www.nber.org/papers/w36146)
+
+*Christopher Campos (University of Chicago Booth School of Business), Eric Chyn (University of Texas at Austin), Ryan Lee (University of Chicago), and John Singleton (University of Rochester). NBER Working Paper 36146, December 2026. Preprint, not peer reviewed.*
+
+A working paper on US K-12 schools. Using purchasing records linked to school test scores, the authors compare achievement before and after districts adopted generative AI platforms built for teachers. Math and English language arts scores rose by 0.066 standard deviations two years after adoption, and by 0.136 in middle schools, and principals in adopting districts reported more differentiated and small-group instruction. This is not a randomized trial, and it tracks district adoption, not what individual teachers did with the tools.
+
+## Tools and product updates
+
+#### [Introducing GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)
+
+*OpenAI. 11 December 2026.*
+
+OpenAI's new flagship model, which the company describes as built for coding, visual design, and professional work. It is rolling out in ChatGPT to Plus, Pro, Business, Edu, and Enterprise accounts; the announcement does not list the Free plan. The announcement does not mention students or teaching.
+
+## Opportunities
+
+#### [Save the date: ASMCUE 2027](https://asm.org/events/asm-conference-for-undergraduate-educators/home)
+
+*American Society for Microbiology. Wednesday to Saturday, November 3-6, 2027, Baltimore, Maryland.*
+
+The ASM Conference for Undergraduate Educators. It is not specific to AI, and registration and program details are not posted yet.
+
+#### [Reminder: Building AI-Powered Learning Experiences, call for papers](https://think.taylorandfrancis.com/special_issues/ai-powered-learning/)
+
+*Journal of Statistics and Data Science Education (Taylor & Francis). Manuscripts due Friday, January 15, 2027.*
+
+---
+
+The summaries above were drafted with AI and reviewed by Keefe Reuther. Read the original before you cite or act on anything here.
