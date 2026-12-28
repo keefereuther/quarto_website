@@ -1,0 +1,69 @@
+---
+title: "AI in Education in the News: week of December 28, 2026"
+description: "Jisc's updated table of age limits and data rules for AI tools, a Science editorial on AI and the training of mathematicians, and a classroom study of Gemini's Guided Learning mode."
+date: 2026-12-28
+categories:
+  - Newsletter
+---
+
+The last issue of 2026, and a quiet one. Jisc updated its table of age limits and data rules for the main AI tools and tried to put a number on the carbon cost of staff using Copilot, a Times Higher Education essay takes up students who lean on chatbots for mental health support, and a Science editorial argues that AI means we need more mathematicians, not fewer. The one research item is a small classroom study in which Gemini's Guided Learning mode helped students during the session and left them scoring lower on the test afterward. SABER 2027 now has an abstract window, and three January deadlines are close.
+
+## Reports, policy, and guidance
+
+#### [Navigating the terms and conditions of generative AI](https://nationalcentreforai.jiscinvolve.org/wp/2026/12/23/navigating-the-terms-and-conditions-of-generative-ai/)
+
+*Paddy Shepperd. Jisc National Centre for AI blog, version 2.1, 23 December 2026.*
+
+A reference table for colleges and universities, updated this week. For each of about 20 tools, including ChatGPT, Gemini, Claude, Microsoft Copilot, Perplexity, Grammarly, and GitHub Copilot, it lists the minimum age, the consent rules, and whether what users type can be used to train the model. This version separates personal accounts from institutionally managed education accounts and clarifies eligibility for learners under 18. The information applies to UK users, and the page says the list is not exhaustive. (Disclosure: I draft this newsletter with Claude, one of the tools in the table.)
+
+#### [Estimating the environmental impact of AI use in education](https://nationalcentreforai.jiscinvolve.org/wp/2026/12/17/estimating-the-environmental-impact-of-ai-use-in-education/)
+
+*Helen Nicholson-Benn. Jisc National Centre for AI blog, 17 December 2026.*
+
+A worked example of how an institution might estimate the footprint of its AI use when developers publish little data. It reviews the per-query energy and water figures that companies have released and several estimation tools, then calculates staff use of Microsoft Copilot at a mid-sized university of 2,855 staff: about 1 tonne of CO2 equivalent a year for light use and about 10 tonnes for heavy use, with image generation accounting for roughly two thirds of the electricity. The post is clear about the limits: the usage pattern is borrowed from Jisc's own staff, only the running of the models is counted, and there are no per-task energy figures for Copilot itself.
+
+#### [Let's not shame students who rely on AI for mental health support](https://www.timeshighereducation.com/opinion/lets-not-shame-students-who-rely-ai-mental-health-support)
+
+*Agnieszka Piotrowska (visiting academic, University of Cambridge). Times Higher Education, opinion, 22 December 2026.*
+
+An opinion essay by a psychologist. Piotrowska describes students who came to doubt AI conversations that had seemed helpful to them, and one who talked with ChatGPT through a distressing night when no person was available. She accepts the concerns about weak safeguards and chatbots reinforcing delusional beliefs, and argues that documented harms do not make every such conversation dangerous. In her view shame keeps students quiet, and universities should invite students to examine their own AI use, while recognizing that AI cannot replace professional care.
+
+#### [More AI requires more mathematicians](https://doi.org/10.1126/science.aen5026)
+
+*Jesse Wolfson and Jeffrey Streets (University of California, Irvine). Science 394(6831):1385, editorial, 24 December 2026.*
+
+An editorial by two mathematics professors. As AI systems solve long-standing research problems, some mathematicians fear the field is becoming obsolete, and some cite AI as a reason to stop taking new graduate students. The authors call this a serious mistake and argue that AI will multiply the need for highly skilled mathematicians across science and engineering. They call for major investment in mathematical training, starting now, because changes to PhD training take 5 to 10 years to reach the workforce.
+
+## Research
+
+### Broader
+
+#### [Do AI Learning Modes Improve Learning Outcomes? An Empirical Study in AI Education](https://arxiv.org/abs/2612.22620v1)
+
+*Wenhan Lyu, Tingting (Rachel) Chung, and Yixuan Zhang (William & Mary and Carnegie Mellon University). arXiv:2612.22620, 14 December 2026. Preprint, not peer reviewed.*
+
+Two classroom studies with 54 master's students in a business analytics course at a US public university, both on neural network concepts. One compared Gemini's Guided Learning mode with instructor-led teaching, and the other compared it with Gemini's ordinary chat mode. Students using Guided Learning scored higher on the in-session worksheet, yet on a test taken right afterward without any help they scored 13 percentage points below the instructor-led group and 16.5 points below the ordinary-chat group. The groups were existing class sections, not randomly assigned, the sample is small, and the authors describe the work as exploratory.
+
+## Opportunities
+
+#### [Call for abstracts: SABER 2027](https://saberbio.wildapricot.org/Annual-Meeting)
+
+*Society for the Advancement of Biology Education Research. Abstracts accepted Monday, February 8 to Monday, February 22, 2027. Virtual day Thursday, July 8, 2027; in-person meeting July 15-18, 2027, Michigan State University, East Lansing.*
+
+The abstract window is now posted, for both in-person and virtual presentations. Early registration opens April 26, 2027.
+
+#### [Reminder: NSF Improving Undergraduate STEM Education (IUSE: EDU)](https://simpler.grants.gov/opportunity/344124)
+
+*National Science Foundation. Proposals due Wednesday, January 20, 2027.*
+
+#### [Reminder: Teaching and Learning with AI 2027, call for proposals](https://aiforall.ucf.edu/teachwithai/)
+
+*University of Central Florida. Proposals due Friday, January 22, 2027, 11:59 p.m. Eastern. Conference June 1-3, 2027, Orlando, in person only.*
+
+#### [Reminder: AIED 2027, call for papers](https://easychair.org/cfp/aied2027)
+
+*International AIED Society. Abstracts due Friday, January 22, 2027, and papers due Monday, February 1, 2027. Conference July 18-23, 2027, Adelaide, Australia.*
+
+---
+
+The summaries above were drafted with AI and reviewed by Keefe Reuther. Read the original before you cite or act on anything here.
